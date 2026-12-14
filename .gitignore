@@ -1,1 +1,11 @@
 /target
+
+.venv
+__pycache__/
+*.pyc
+
+workers/inference_pb2*.py
+
+.env
+*.log
+.DS_Store
