@@ -1,0 +1,16 @@
+syntax = "proto3";
+package pitwall;
+
+service Inference{
+    rpc Generate(GenerateRequest) returns (GenerateResponse);
+}
+
+message GenerateRequest{
+    string request_id = 1;
+    string prompt = 2;
+}
+
+message GenerateResponse{
+    string request_id = 1;
+    string text = 2;
+}
